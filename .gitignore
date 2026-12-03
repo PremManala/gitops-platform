@@ -1,0 +1,12 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# IntelliJ
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
